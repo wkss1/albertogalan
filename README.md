@@ -1,21 +1,40 @@
-# albertogalan
-
 # Hi, I'm Alberto Galán 👋
 
-Crypto-native engineer & educator. I run blockchain & zero-knowledge nodes, build in DeFi, and make Web3 understandable.
+**Engineer, programmer, and Web3 builder from Costa Rica.**
 
-- 🔭 Founder of **Inbest** (Web3/DeFi education) · Founding member of **Ethereum Costa Rica**
-- 🛠️ I run **L1/L2 & ZK proof nodes** (GPU/CUDA) and self-hosted AI models on local GPU
-- 🎤 MC at **TicoBlockchain 2025** · Speaker at **Blockchain Jungle** · created Costa Rica's **first university blockchain module**
-- 🌎 Costa Rica · EN / ES
+I build products, communities, and infrastructure around **DeFi, onchain finance, and emerging blockchain ecosystems**.
 
-### 📌 Featured
-- **[nodo-aztec](https://github.com/wkss1/nodo-aztec)** — Step-by-step guide to run an **Aztec L2 sequencer node**
-- **[OPTIMISM-UNIVERSITY-MODULE](https://github.com/wkss1/OPTIMISM-UNIVERSITY-MODULE)** — First university blockchain module in Costa Rica (CENFOTEC + Optimism)
-- **[nodo-sepolia](https://github.com/wkss1/nodo-sepolia)** — Run an Ethereum **Sepolia** node (geth + lighthouse, Docker)
+I’m the founder of **InBest**, a DeFi-focused community and product ecosystem, and a co-founder of **Ethereum Costa Rica**. I’ve also led several blockchain initiatives in Costa Rica, including the creation of the country’s first university-level blockchain module.
 
-### 🧰 Focus
-`Web3` · `DeFi` · `Zero-Knowledge` · `Node Operations` · `Marketing & Growth` · `AI Automation` · `Developer Education`
+Currently building **BASKT** — a social launchpad for onchain indices on **Robinhood Chain**, an Arbitrum Orbit L2.
 
-### 🔗 Links
-[Portfolio / CV](#) · [LinkedIn](https://www.linkedin.com/in/albertogalanb) · [X @InBestProgram](https://x.com/InBestProgram)
+### 🚀 Current
+
+* 🧺 **[BASKT](https://onchainbaskt.com/)** — Social launchpad for onchain indices. Anyone can create and launch a basket of tokens as a tradable ERC-20, combining social discovery with onchain exposure.
+* 🏗️ **InBest** — DeFi education, community, and tools focused on helping users understand and manage onchain portfolios.
+* 🛠️ **Defier** — Open-source DeFi portfolio tooling for tracking positions, evaluating lending and LP strategies, simulating scenarios, and measuring real APR and impermanent loss.
+
+### 🌎 Community & Education
+
+* **Co-founder — Ethereum Costa Rica**
+* **Founder — InBest**
+* Created Costa Rica's **first university-level blockchain module**
+* **CENFOTEC + Optimism** — developed and delivered a hands-on Optimism curriculum
+* Speaker, educator, and community builder across Costa Rica's Web3 ecosystem
+
+### 🧰 Technical Focus
+
+`Web3` · `DeFi` · `Onchain Finance` · `Smart Contracts` · `L2s` · `Zero-Knowledge` · `Node Operations` · `AI Automation` · `Developer Education`
+
+I’m particularly interested in building products at the intersection of **crypto, markets, technology, and social coordination**.
+
+### 📌 Featured Projects
+
+* **[Defier](https://github.com/wkss1/defier)** — DeFi portfolio analytics and strategy tooling.
+* **[OPTIMISM-UNIVERSITY-MODULE](https://github.com/wkss1/OPTIMISM-UNIVERSITY-MODULE)** — University blockchain curriculum developed with CENFOTEC and Optimism.
+* **[nodo-aztec](https://github.com/wkss1/nodo-aztec)** — Guide to running an Aztec L2 sequencer node.
+* **[nodo-sepolia](https://github.com/wkss1/nodo-sepolia)** — Ethereum Sepolia node setup using Geth + Lighthouse + Docker.
+
+### 🔗 Connect
+
+[LinkedIn](https://www.linkedin.com/in/albertogalanb) · [X](https://x.com/albertogalan) · [InBest](https://inbestprogram.com) · [BASKT](https://onchainbaskt.com/)
